@@ -1,0 +1,26 @@
+# 🏡 Living Village — Interactive Seasonal Desktop Wallpaper
+
+A lightweight, pixel-art 2D live wallpaper for Windows built with Python and Pygame. The village lives in real-time behind your desktop icons, automatically syncing with your PC's clock and calendar.
+
+![Village Preview](preview.gif)
+
+## ✨ Features
+* **4 Dynamic Seasons:**
+  * **Autumn:** Golden falling leaves, migrating birds, pumpkin patches, and mushroom foraging.
+  * **Winter:** Lumberjacks hauling firewood to house sheds, snow sweeping, sledding, ice skating, holiday tree decorating, snowman building, and night fireworks.
+  * **Spring:** Multi-stage garden farming (plowing, planting, watering, random crop growth, and harvesting), rain showers with puddles, ducks, and lake fishing.
+  * **Summer:** Meadow mowing, hay cart transport up to the distant mountain barn, lake rowing boat, and evening campfire gatherings with fireflies.
+* **Native Windows Desktop Integration:** Embeds directly behind desktop icons (`WorkerW`) with ultra-low memory usage (~32 MB RAM).
+* **Built-in Overlay Settings (`F9`):** Switch seasons manually or sync with real date/time, toggle `30 / 60 FPS` power-saving mode, and hide/show desktop icons (`F10`).
+
+## 🚀 How to Run
+1. Download `LivingVillageWallpaper.exe` from the **Releases** tab and double-click to run.
+2. Or run from source:
+   ```bash
+   pip install pygame
+   python main.py
+   ```
+
+## ⌨️ Controls
+* **`F9`** (or top-right **`[≡]`** icon) — Open / Close Settings Menu
+* **`F10`** — Hide / Show Windows Desktop Icons
