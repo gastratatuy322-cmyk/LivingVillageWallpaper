@@ -24,3 +24,12 @@ A lightweight, pixel-art 2D live wallpaper for Windows built with Python and Pyg
 ## ⌨️ Controls
 * **`F9`** (or top-right **`[≡]`** icon) — Open / Close Settings Menu
 * **`F10`** — Hide / Show Windows Desktop Icons
+* ## 📊 Performance & Tested Hardware
+
+Tested and optimized to run smoothly on older integrated graphics without a dedicated GPU:
+
+* **CPU:** AMD A8 PRO-7600B R7 (4 Cores, 3.10 GHz)
+* **GPU:** AMD Radeon R7 Graphics (2 GB Integrated)
+* **RAM:** 16 GB DDR3
+* **Display:** 1366×768, Windows 10/11 (64-bit)
+* **App Footprint:** ~32 MB RAM | ~8–10% CPU (`30 FPS` power-saving mode)
