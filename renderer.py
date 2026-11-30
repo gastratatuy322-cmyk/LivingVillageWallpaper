@@ -77,7 +77,7 @@ def draw_hex_plaza(screen, cx, cy, radius, is_winter):
         py = cy + int(radius * 0.65 * math.sin(angle))
         points.append((px, py))
     pygame.draw.polygon(screen, plaza_color, points)
-    pygame.draw. polygon(screen, border_color, points, 3)
+    pygame.draw.polygon(screen, border_color, points, 3)
 def draw_lake(screen, x, y, w, h, water_color, is_winter, tick):
     shore_color = (210, 220, 230) if is_winter else (195, 175, 130)
     pygame.draw.ellipse(screen, shore_color, (x - 6, y - 4, w + 12, h + 8))
