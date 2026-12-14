@@ -40,7 +40,7 @@ Hi! I'm a 17-year-old indie developer from Ukraine, building and optimizing apps
 
 ### How to Donate
 
-* Card / Apple Pay / Google Pay: https://monobank.ua
+* Card / Apple Pay / Google Pay: https://send.monobank.ua/jar/7hbkxsVmS7
 * USDC / USDT (Polygon): 0xFf767F75EA8af6482414DcfA43CF6F551436A2C5
 * USDC / USDT (Solana): GNKWxqnwr6g2WgTLfprk7TuPXLk4eCrnc423moBf4MYb
 
