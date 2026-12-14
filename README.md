@@ -33,3 +33,20 @@ Tested and optimized to run smoothly on older integrated graphics without a dedi
 * **RAM:** 16 GB DDR3
 * **Display:** 1366×768, Windows 10/11 (64-bit)
 * **App Footprint:** ~32 MB RAM | ~8–10% CPU (`30 FPS` power-saving mode)
+
+☕ Support the Developer
+Hi! I'm a 17-year-old indie developer from Ukraine. As you can see in the tested hardware above, I'm currently building and optimizing projects on an older AMD A8 setup.
+I'm saving up for a new laptop (~$800) so I can work on more complex local AI projects and keep developing tools like Living Village Wallpaper. If you enjoy this live wallpaper and want to support my future updates, any contribution is hugely appreciated!
+How to Donate
+• Card / Apple Pay / Google Pay (monobank Jar): https://send.monobank.ua/jar/7hbkxsVmS7
+• Crypto — USDC / USDT (Polygon network):
+
+0xFf767F75EA8af6482414DcfA43CF6F551436A2C5
+
+• Crypto — USDC / USDT (Solana network):
+
+GNKWxqnwr6g2WgTLfprk7TuPXLk4eCrnc423moBf4MYb
+
+(Note: Please make sure to select the matching network — Polygon or Solana — when sending crypto).
+Thank you so much for downloading and supporting indie dev!
+
